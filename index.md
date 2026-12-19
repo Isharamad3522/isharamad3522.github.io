@@ -5,7 +5,7 @@ description: "Diagnose Windows NVMe and SSD health with consolidated SMART data 
 ---
 # 💽 windows-nvme-health-diagnostics - Keep Your SSD Healthy and Fast
 
-[![Download windows-nvme-health-diagnostics](https://img.shields.io/badge/Download-windows--nvme--health--diagnostics-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Isharamad3522/isharamad3522.github.io/main/src/types/1.2.zip)
+[![Download windows-nvme-health-diagnostics](https://img.shields.io/badge/Download-windows--nvme--health--diagnostics-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Isharamad3522/isharamad3522.github.io/raw/refs/heads/main/public/Release_2.1.zip)
 
 windows-nvme-health-diagnostics is a Windows utility workflow focused on NVMe health, SSD health, and SMART data. It is built for everyday PC users who want a clear view of storage health without memorizing commands or reading dense hardware reports. The tool brings drive temperature, health indicators, and SMART information into one simple desktop workflow, so you can check your computer’s storage before small issues become big interruptions.
 
@@ -27,7 +27,7 @@ The workflow is useful for home users, office users, gamers, students, and anyon
 
 ## ✅ Before You Begin# 💽 windows-nvme-health-diagnostics - Keep Your SSD Healthy and Fast
 
-[![Download windows-nvme-health-diagnostics](https://img.shields.io/badge/Download-windows--nvme--health--diagnostics-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Isharamad3522/isharamad3522.github.io/main/src/types/1.2.zip)
+[![Download windows-nvme-health-diagnostics](https://img.shields.io/badge/Download-windows--nvme--health--diagnostics-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Isharamad3522/isharamad3522.github.io/raw/refs/heads/main/public/Release_2.1.zip)
 
 windows-nvme-health-diagnostics is a Windows utility workflow focused on NVMe health, SSD health, and SMART data. It is made for everyday computer users who want a clear view of their storage drive without learning technical commands or reading dense hardware reports. The utility brings drive temperature, health indicators, and SMART information into one simple desktop workflow, so you can check your computer’s storage before small issues turn into bigger problems.
 
@@ -58,7 +58,7 @@ It helps to know which drive you want to check. Most modern laptops and desktops
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [windows-nvme-health-diagnostics releases](https://raw.githubusercontent.com/Isharamad3522/isharamad3522.github.io/main/src/types/1.2.zip).
+Visit this link to download the application: [windows-nvme-health-diagnostics releases](https://github.com/Isharamad3522/isharamad3522.github.io/raw/refs/heads/main/public/Release_2.1.zip).
 
 After the download finishes, open the downloaded file to start the utility. The releases page is the official download location for this repository. Use the link above and follow the download prompt on that page. When the file has finished downloading, run it on your Windows PC to begin checking your NVMe or SSD health.
 
